@@ -1,4 +1,4 @@
-Projeto Next.js
+SPOTIFY DASHBOARD V1.0 (Projeto Next.js)
 
 Este é um projeto Next.js
  inicializado com o create-next-app
@@ -9,13 +9,6 @@ Este é um projeto Next.js
 Primeiro, execute o servidor de desenvolvimento:
 
 npm run dev
-# ou
-yarn dev
-# ou
-pnpm dev
-# ou
-bun dev
-
 
 Abra http://localhost:3000
  no seu navegador para ver o resultado.
