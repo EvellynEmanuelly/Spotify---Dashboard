@@ -1,42 +1,36 @@
-SPOTIFY DASHBOARD V1.0 (Projeto Next.js)
+# Spotify Dashboard 🎵
 
-Este é um projeto Next.js
- inicializado com o create-next-app
-.
+Dashboard web para visualizar dados do Spotify, desenvolvido com Next.js e TypeScript. O projeto explora renderização no servidor, rotas dinâmicas e otimização automática, com estrutura modular e foco em desempenho.
 
-🚀 Começando
+Os dados são exibidos em gráficos interativos, com leitura de arquivos CSV e visualizações que facilitam a análise.
 
-Primeiro, execute o servidor de desenvolvimento:
+## Funcionalidades
 
+- Visualização de dados em gráficos (Chart.js e Plotly)
+- Leitura e processamento de arquivos CSV
+- Interface moderna e responsiva
+- Componentes reutilizáveis
+
+## Tecnologias
+
+- Next.js 15, React 18 e TypeScript
+- Tailwind CSS e shadcn/ui
+- Chart.js, react-chartjs-2 e Plotly.js
+- PapaParse para leitura de CSV
+
+## Como executar
+
+```bash
+npm install
 npm run dev
+```
 
-Abra http://localhost:3000
- no seu navegador para ver o resultado.
+Abra [http://localhost:3000](http://localhost:3000) no navegador para ver o resultado.
 
-Você pode começar a editar a página modificando o arquivo app/page.tsx.
-A página será atualizada automaticamente conforme você faz alterações.
+## Estrutura
 
-Este projeto utiliza next/font
- para otimizar e carregar automaticamente a fonte Geist
-, uma nova família tipográfica da Vercel.
-
-📘 Saiba Mais
-
-Para aprender mais sobre o Next.js, consulte os seguintes recursos:
-
-Documentação do Next.js
- — aprenda sobre os recursos e a API do Next.js.
-
-Aprenda Next.js
- — um tutorial interativo sobre Next.js.
-
-Você também pode visitar o repositório oficial do Next.js no GitHub
- — contribuições e feedback são bem-vindos!
-
-☁️ Implantação na Vercel
-
-A maneira mais fácil de implantar seu aplicativo Next.js é usando a plataforma Vercel
-, criada pelos desenvolvedores do Next.js.
-
-Confira a documentação de implantação do Next.js
- para mais detalhes.
+```
+src/
+├── app/         # Páginas e rotas
+└── components/  # Componentes do dashboard
+```
