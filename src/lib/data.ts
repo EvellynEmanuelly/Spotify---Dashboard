@@ -157,7 +157,7 @@ export function decode(raw: Raw): DashboardData {
 }
 
 export async function loadDashboardData(): Promise<DashboardData> {
-  const res = await fetch("/data/dashboard-data.json");
+  const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/data/dashboard-data.json`);
   if (!res.ok) throw new Error(`Falha ao carregar os dados (${res.status})`);
   return decode((await res.json()) as Raw);
 }

@@ -16,7 +16,11 @@ const csp = [
   "frame-ancestors 'none'",
 ].join("; ");
 
+const isPages = process.env.GITHUB_PAGES === "true";
+const basePath = isPages ? "/Spotify---Dashboard" : "";
+
 const nextConfig: NextConfig = {
+  ...(isPages ? { output: "export" as const, basePath, images: { unoptimized: true } } : {}),
   async headers() {
     return [
       {

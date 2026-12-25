@@ -2,7 +2,7 @@
 
 Dashboard de análise dos charts do Spotify de **2017 a 2021**, refeita a partir dos dados: um CSV histórico de charts diários foi limpo e agregado em notebook (Google Colab), e a dashboard apresenta os resultados — músicas, artistas, países, chart viral50, tendência e um retrato atual separado.
 
-> **Versão atual: 2.0.0.** A primeira versão está preservada em [`legacy-v1/`](legacy-v1/) e no histórico do Git. Veja o [CHANGELOG](CHANGELOG.md).
+> **Versão atual: 2.0.0.** 🚀 [Abrir a dashboard ao vivo](https://evellynemanuelly.github.io/Spotify---Dashboard/) A primeira versão está preservada em [`legacy-v1/`](legacy-v1/) e no histórico do Git. Veja o [CHANGELOG](CHANGELOG.md).
 
 ## O que a v2.0 traz
 
