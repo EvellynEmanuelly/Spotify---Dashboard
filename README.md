@@ -2,7 +2,7 @@
 
 Dashboard de análise dos charts do Spotify de **2017 a 2021**, refeita a partir dos dados: um CSV histórico de charts diários foi limpo e agregado em notebook (Google Colab), e a dashboard apresenta os resultados — músicas, artistas, países, chart viral50, tendência e um retrato atual separado.
 
-> **Versão atual: 2.0.0.** 🚀 [Abrir a dashboard ao vivo](https://evellynemanuelly.github.io/Spotify---Dashboard/) A primeira versão está preservada em [`legacy-v1/`](legacy-v1/) e no histórico do Git. Veja o [CHANGELOG](CHANGELOG.md).
+> **Versão atual: 2.0.0.** 🚀 A dashboard roda compilada dentro do [portfólio](https://evellynemanuelly.github.io/) — no card do Spotify, botão “Abrir dashboard” (build interno em `projetos/spotify-dashboard/`, sem site separado). A primeira versão está preservada em [`legacy-v1/`](legacy-v1/) e no histórico do Git. Veja o [CHANGELOG](CHANGELOG.md).
 
 ## O que a v2.0 traz
 
@@ -81,7 +81,7 @@ npm run build
 npm start
 ```
 
-Não há link ao vivo publicado por enquanto; a dashboard roda localmente a partir deste repositório.
+Para usar ao vivo, abra o [portfólio](https://evellynemanuelly.github.io/) e clique em “Abrir dashboard” no card do Spotify: a v2.0 é compilada como build estático (`BASE_PATH=/projetos/spotify-dashboard`) e servida de dentro do próprio portfólio, sem publicação separada. Localmente, roda a partir deste repositório com os comandos acima.
 
 ## Como exportar um PDF
 

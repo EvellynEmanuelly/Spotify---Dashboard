@@ -17,10 +17,13 @@ const csp = [
 ].join("; ");
 
 const isPages = process.env.GITHUB_PAGES === "true";
-const basePath = isPages ? "/Spotify---Dashboard" : "";
+// BASE_PATH permite compilar a dashboard dentro de outro site
+// (ex.: /projetos/spotify-dashboard no portfólio), sem site separado.
+const basePath = process.env.BASE_PATH ?? (isPages ? "/Spotify---Dashboard" : "");
+const isStaticExport = isPages || Boolean(process.env.BASE_PATH);
 
 const nextConfig: NextConfig = {
-  ...(isPages ? { output: "export" as const, basePath, images: { unoptimized: true } } : {}),
+  ...(isStaticExport ? { output: "export" as const, basePath, images: { unoptimized: true } } : {}),
   async headers() {
     return [
       {
