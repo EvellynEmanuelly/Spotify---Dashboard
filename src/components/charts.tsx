@@ -55,7 +55,25 @@ export function BarChart<T>({
   const max = Math.max(...items.map(value), 1);
   const bw = (W - P - 16) / Math.max(items.length, 1);
   return (
-    <div className="chartwrap">
+    <>
+    {/* Celular: barras horizontais legíveis, sem rolagem lateral. */}
+    <div className="chart-mobile">
+      {items.map((item, i) => (
+        <div className="hbar" key={`${label(item)}-${i}`}>
+          <div className="hbar-head">
+            <span className="hbar-name" title={label(item)}>{label(item)}</span>
+            <strong className="hbar-value">{fmt(value(item))}</strong>
+          </div>
+          <div className="hbar-track">
+            <div
+              className="hbar-fill"
+              style={{ width: `${Math.max((value(item) / max) * 100, 1.5)}%` }}
+            />
+          </div>
+        </div>
+      ))}
+    </div>
+    <div className="chartwrap chart-desktop">
       <svg viewBox={`0 0 ${W} ${H}`} role="img">
         {[0, 1, 2, 3, 4].map((i) => {
           const y = P + ((H - P - B) * i) / 4;
@@ -92,6 +110,7 @@ export function BarChart<T>({
         })}
       </svg>
     </div>
+    </>
   );
 }
 
@@ -104,7 +123,7 @@ export function LineChart({
   const max = Math.max(...series.flatMap((s) => s.data.map((d) => d[1] * s.scale)), 1);
   const months = series[0]?.data ?? [];
   return (
-    <div className="chartwrap">
+    <div className="chartwrap linechart">
       <svg viewBox={`0 0 ${W} ${H}`} role="img">
         {series.map((s, si) => (
           <polyline
